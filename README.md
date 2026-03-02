@@ -1,5 +1,5 @@
 # CYBERSECURITY
-Cybersecurity projects from Johns Hopkins University Whiting School of Engineering — IT security, data protection, and AI-powered security systems. Starting soon.
+Cybersecurity projects from Johns Hopkins University Whiting School of Engineering — IT security, data protection, and AI-powered security systems. Starting on March 26, 2026.
 
 # 🔐 JOHN HOPKINS UNIVERSITY: Cybersecurity Portfolio — APOLLO_AiX
 **Institution:** Johns Hopkins University | Whiting School of Engineering
@@ -35,6 +35,7 @@ Advanced cybersecurity training at the intersection of AI and security — cover
 
 ## 🔗 Connect
 - 📷 Instagram: [@apollo_aix](https://instagram.com/apollo_aix)
+- 💼 LinkedIn: [https://www.linkedin.com/in/apollosebastian/]
 - 🌐 GitHub Profile: [github.com/ASebastianAiX](https://github.com/ASebastianAiX)
 
 > *Repository actively updated as coursework progresses.*
